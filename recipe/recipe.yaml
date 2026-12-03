@@ -14,7 +14,7 @@ source:
   sha256: ff0f3157b485f46347f9e585a2de8f9a70b6d03a49bedb584d57d5f7130886cf
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
@@ -31,7 +31,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - scipy >=1.11.1,<1.19.0
-    - ase >=3.23.0,<3.30.0
+    - ase >=3.23.0,<3.31.0
     - numpy >=1.26.0,<2.6.0
     - pandas >=2.0.3,<3.2.0
 tests:
